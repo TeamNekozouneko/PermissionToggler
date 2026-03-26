@@ -1,0 +1,4 @@
+name: PermissionToggler
+version: '1.0-SNAPSHOT'
+main: net.nekozouneko.permissionToggler.PermissionToggler
+api-version: '1.21'
